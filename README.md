@@ -1,6 +1,15 @@
-# Log File Analyzer Using C++ STL Containers
 
-## Project Overview
+# 🚀 Log File Analyzer Using C++ STL Containers
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus">
+  <img src="https://img.shields.io/badge/STL-Containers-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-green?style=for-the-badge">
+</p>
+
+---
+
+## 📌 Project Overview
 
 The **Log File Analyzer** is a C++ application developed to read, process, and analyze server log files using Standard Template Library (STL) containers.
 
@@ -10,7 +19,7 @@ This project reads log records from a text file (`logfile.txt`) and analyzes the
 
 It demonstrates the practical application of C++ STL containers, file handling, object-oriented programming, searching, sorting, and data analysis.
 
-## Objectives
+## 🎯 Objectives
 
 - Read and process server log records from a text file.
 - Store log records efficiently using C++ STL containers.
@@ -23,28 +32,28 @@ It demonstrates the practical application of C++ STL containers, file handling, 
 - Calculate requests within a specified time interval.
 - Understand the practical usage of different STL containers.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-| Technology      | Purpose                         |
-|-----------------|---------------------------------|
-| C++             | Programming language            |
-| C++ STL         | Data storage and analysis       |
-| File Handling   | Reading log files               |
-| OOP             | Class-based modular programming |
-| GCC / G++       | Compilation                     |
-| Linux / Windows | Development environment         |
+| Technology | Purpose |
+|---|---|
+| C++ | Programming language |
+| C++ STL | Data storage and analysis |
+| File Handling | Reading log files |
+| OOP | Class-based modular programming |
+| GCC / G++ | Compilation |
+| Linux / Windows | Development environment |
 
-## C++ STL Containers Used
+## 📚 C++ STL Containers Used
 
-| STL Container   | Usage in Project                             |
-|-----------------|----------------------------------------------|
-| `vector`        | Stores all log records                       |
-| `map`           | Maintains log-level frequency                |
-| `unordered_map` | Counts requests from each IP address         |
-| `multimap`      | Indexes log records using timestamps         |
-| `string`        | Stores timestamps, IP addresses, log levels, and messages |
+| STL Container | Usage in Project |
+|---|---|
+| `vector` | Stores all log records |
+| `map` | Maintains log-level frequency |
+| `unordered_map` | Counts requests from each IP address |
+| `multimap` | Indexes log records using timestamps |
+| `string` | Stores timestamps, IP addresses, log levels, and messages |
 
-### Why These Containers?
+### 🔍 Why These Containers?
 
 - **vector:** Allows log records to be stored and accessed using indexes.
 - **map:** Stores log levels with their corresponding counts in sorted key order.
@@ -52,53 +61,53 @@ It demonstrates the practical application of C++ STL containers, file handling, 
 - **multimap:** Allows multiple log records to have the same timestamp and keeps timestamp keys sorted.
 - **string:** Handles text information from log records.
 
-## Project Features
+## ✨ Project Features
 
-### 1. Read Log File
+### 1. 📂 Read Log File
 
 Reads server log records from `logfile.txt` using file handling (`ifstream`).
 
-### 2. Display Total Logs
+### 2. 📊 Display Total Logs
 
 Displays the total number of valid log records stored in the application.
 
-### 3. Log Level Frequency
+### 3. 📈 Log Level Frequency
 
 Counts and displays the number of INFO, WARN, and ERROR records.
 
-### 4. IP Address Count
+### 4. 🌐 IP Address Count
 
 Displays the number of requests received from each IP address.
 
-### 5. Top 3 IP Addresses
+### 5. 🏆 Top 3 IP Addresses
 
 Identifies and displays the three IP addresses with the highest request counts.
 
-### 6. Search By IP
+### 6. 🔎 Search By IP
 
 Searches and displays all log records associated with a specified IP address.
 
-### 7. Search By Log Level
+### 7. 🔎 Search By Log Level
 
 Finds and displays records matching a specified log level.
 
-### 8. Search By IP and Log Level
+### 8. 🔎 Search By IP and Log Level
 
 Searches records using both IP address and log level.
 
-### 9. Display ERROR Logs
+### 9. ❌ Display ERROR Logs
 
 Filters and displays only ERROR-level records.
 
-### 10. Search By Keyword
+### 10. 🔑 Search By Keyword
 
 Searches for a specific keyword within log messages.
 
-### 11. Requests Per Time Window
+### 11. ⏱️ Requests Per Time Window
 
 Finds and displays log records within a user-specified time interval.
 
-## Log File Format
+## 📝 Log File Format
 
 Each log record follows this format:
 
@@ -119,30 +128,25 @@ YYYY-MM-DD HH:MM:SS LOG_LEVEL IP_ADDRESS MESSAGE
 ### Log Level Description
 
 | Level | Description |
-|-------|-------------|
-| INFO  | Normal information about server activities |
-| WARN  | Indicates a warning or potential issue |
+|---|---|
+| INFO | Normal information about server activities |
+| WARN | Indicates a warning or potential issue |
 | ERROR | Indicates an error or failure |
 
-## Project Folder Structure
+## 📁 Project Folder Structure
 
 ```text
 Log-File-Analyzer/
 │
 ├── LogEntry.h
-│
 ├── LogAnalyzer.h
-│
 ├── LogAnalyzer.cpp
-│
 ├── main.cpp
-│
 ├── logfile.txt
-│
 └── README.md
 ```
 
-### File Description
+### 📄 File Description
 
 - **LogEntry.h:** Defines the structure for storing individual log records.
 - **LogAnalyzer.h:** Declares the LogAnalyzer class, data members, and member functions.
@@ -151,18 +155,18 @@ Log-File-Analyzer/
 - **logfile.txt:** Contains the input server log records.
 - **README.md:** Documents the project.
 
-## How to Compile and Run
+## ⚙️ How to Compile and Run
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/shaikdilsha67/Log-File-Analyzer.git
+git clone https://github.com/shaikdilsha67/Log-File-Analyzer-Using-C-STL-Containers.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Log-File-Analyzer
+cd Log-File-Analyzer-Using-C-STL-Containers
 ```
 
 ### Step 3: Compile the Project
@@ -187,7 +191,7 @@ analyzer.exe
 
 **Note:** Make sure `logfile.txt` is present in the program's current working directory.
 
-## Menu-Driven Interface
+## 🖥️ Menu-Driven Interface
 
 ```text
 ====================================
@@ -206,7 +210,7 @@ analyzer.exe
 0. Exit
 ```
 
-## Sample Output
+## 📊 Sample Output
 
 ### 1. Total Log Records
 
@@ -257,7 +261,7 @@ Message: Timeout occurred
 Total ERROR entries: 2
 ```
 
-## Concepts Covered
+## 🧠 Concepts Covered
 
 This project provides practical experience in:
 
@@ -275,7 +279,7 @@ This project provides practical experience in:
 - Date and Time Handling
 - Modular Programming
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
 - Support for larger log files.
 - Add more log levels and filtering options.
@@ -284,7 +288,7 @@ This project provides practical experience in:
 - Implement real-time log monitoring.
 - Export analysis results to a report file.
 
-## Conclusion
+## 🏁 Conclusion
 
 The Log File Analyzer project demonstrates how C++ STL containers can be used to efficiently store, organize, search, and analyze server log records.
 
@@ -292,7 +296,7 @@ By implementing different searching, sorting, counting, and filtering operations
 
 It also demonstrates how structured log analysis can help identify server errors, monitor IP address activity, and understand server events.
 
-## Author
+## 👨‍💻 Author
 
 **Shaik Dilsha**
 
